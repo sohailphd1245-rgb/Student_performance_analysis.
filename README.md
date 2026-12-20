@@ -32,3 +32,7 @@ The dataset contains 15 student records with the following information:
 
 ## Note
 This project focuses on data analysis and machine learning data preparation. No machine learning model was trained.
+## Project Status
+The project has been completed successfully.
+Data analysis, five visualizations, feature selection, and train-test splitting have been completed.
+The project files are uploaded to GitHub.
